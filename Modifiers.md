@@ -1,5 +1,7 @@
-## As of version 2.0b9, modifiers can be modified in game using mcm debug menu. For that reason here is quick tutorial on how to correctly add modifiers.
 
+## Info  
+As of version 2.0b9, modifiers can be modified in game using mcm debug menu.  
+For that reason, here is a quick tutorial on how to correctly add modifiers.  
 
 ***
 All modifiers are made from 2 parts. Modifier name, and parameters. Syntax is as follows
