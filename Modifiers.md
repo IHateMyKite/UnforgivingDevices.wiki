@@ -2,8 +2,9 @@
 ## Info  
 As of version 2.0b9, modifiers can be modified in game using mcm debug menu.  
 For that reason, here is a quick tutorial on how to correctly add modifiers.  
-
 ***
+
+## Syntax
 All modifiers are made from 2 parts. Modifier name, and parameters. Syntax is as follows
 
 `"modname";"param1,param2,..."`
@@ -12,7 +13,7 @@ Every modifier can have the different number of parameters, and some have none. 
 
 ***
 
-# Current list of modifiers:
+## Current list of modifiers:
 
 ### DOR  
 **Meaning**: Destroy on remove  
