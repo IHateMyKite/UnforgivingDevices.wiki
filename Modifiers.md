@@ -20,34 +20,35 @@ Every modifier can have the different number of parameters, and some have none. 
 **Function**: Unlocking the device will also remove it from actor inventory.  
 **Parameters**: None  
 **Example**: `DOR`  
+***  
 ### Sentient  
 **Meaning**: Sentient  
 **Function**: Device have chance of activating itself when actor active struggle minigame on it  
 **Parameters**:  
 1 - Chance, Int in range 0-100   
 **Example**: `Sentient;50` -> Results in 50% chance of device activating itself when actors try to struggle  
-
+***
 ### Regen  
 **Meaning**: Regeneration  
 **Function**: Device slowly repairs itself  
 **Parameters**:  
 1 - Regeneration per day, Int  
 **Example**: `Regen;240` -> Results in device repairing 240 durability per day, or 10 durability per hour  
-
+***  
 ### Loose  
 **Meaning**: Loose  
 **Function**: Device can be struggled from even when actor have tied hands  
 **Parameters**:  
 1 - Struggle effectivity, float in range 0.0-1.0  
 **Example**: `Loose;0.8` -> Device can be struggled from with 80% effectivity  
-
+***  
 ### _HEAL  
 **Meaning**: Healer  
 **Function**: Device is slowly healing all other devices  
 **Parameters**:  
 1 - Regeneration per day, Int  
 **Example**: `_HEAL;240` -> Results in device repairing all devices (itself included) by 240 durability per day, or 10 durability per hour  
-
+***  
 ### LootGold  
 **Meaning**: Gold Loot  
 **Function**: Device will reward actor with gold when unlocked  
@@ -55,8 +56,7 @@ Every modifier can have the different number of parameters, and some have none. 
 1 - Minimum gold rewarded, Int  
 2 - (optional) Maximum gold rewarded, Int, not filling this parameter will result in actor gaining fixed amount of gold  
 **Example**: `LootGold;100,500` -> Actor will get random amount of gold in range 100-500  
-
-
+***  
 ### MAH  
 **Meaning**: Hour manifest  
 **Function**: Device have chance to manifest other device every hour  
@@ -64,7 +64,7 @@ Every modifier can have the different number of parameters, and some have none. 
 1 - Chance, Int, range 1,100  
 2 - (optional) Number of devices manifested, Int, Not filling this will result in only 1 device being manifested  
 **Example**: `MAH;10,2` -> Device have 10% chance of manifesting 2 devices every hour  
-
+***  
 ### MAO  
 **Meaning**: Orgasm manifest  
 **Function**: Device have chance to manifest other device when actor orgasms  
