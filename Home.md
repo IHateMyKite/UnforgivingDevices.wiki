@@ -121,6 +121,7 @@ Minigame widget will randomly change color. Holding the S button while color is 
 * Red: Reduce stamina consumption by 75%
 * Green: Reduces orgasm progress. Also reduces stamina consumption by 25%.
 * Blue: Reduces arousal. Also reduces stamina consumption by 25%.  
+
 Effects are active for as long as the button is pressed and the color is changed.If the button is pressed while color is normal (pink), stamina consumption will increase by 100%. Duration of how long will be color changed is random, so sometimes its better to stop pressing the S button befor it changes to normal color and starts draining more stamina
 
 # Other functionality
