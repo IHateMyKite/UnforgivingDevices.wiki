@@ -23,7 +23,7 @@ Every modifier can have the different number of parameters, and some have none. 
 ***  
 ### Sentient  
 **Meaning**: Sentient  
-**Function**: Device have chance of activating itself when actor active struggle minigame on it  
+**Function**: Device have chance of activating itself when actor activate struggle minigame on the said device 
 **Parameters**:  
 1 - Chance, Int in range 0-100   
 **Example**: `Sentient;50` -> Results in 50% chance of device activating itself when actors try to struggle  
