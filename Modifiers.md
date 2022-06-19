@@ -74,8 +74,8 @@ Every modifier can have the different number of parameters, and some have none. 
 **Example**: `MAH;10,2` -> Device have 10% chance of manifesting 2 devices when actor orgasms  
 ***  
 ### _L_CHEAP
-**Meaning**: Cheap Locks
-**Function**: Device have chance of getting jammed locks every hour. Also have chance (1/10) of getting jammed locks when wearer is attacked.
+**Meaning**: Cheap Locks  
+**Function**: Device have chance of getting jammed locks every hour. Also have chance (1/10) of getting jammed locks when wearer is attacked.  
 **Parameters**:  
 1 - Chance, Int, range 1,100  
 **Example**: `_L_CHEAP;50` -> Device have 50% chance of getting jammed lock every hour. There is also 5% chance of getting jammed lock when wearer is attacked
