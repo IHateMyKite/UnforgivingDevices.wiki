@@ -55,3 +55,18 @@ This system uses progress, so actor need to reach orgasm. New bar is added above
 
 # Default Keyboard layout
 ![keyboard](https://user-images.githubusercontent.com/103142567/174483845-40e2120a-e6ec-4da1-9f5a-169d76eaeeb0.png)
+
+# Image tutorial
+![T1e](https://user-images.githubusercontent.com/103142567/174484243-38241d5f-6f9d-474a-876c-2aaee1f4236e.png)
+![T2e](https://user-images.githubusercontent.com/103142567/174484247-ad724ba2-24c3-4277-a290-90bac3cd3f28.png)
+![T3e](https://user-images.githubusercontent.com/103142567/174484249-211251d0-8f50-4c9c-9bc8-f1622908e797.png)
+![T4e](https://user-images.githubusercontent.com/103142567/174484252-2a6c6b91-ea67-4db5-bffd-e3c03616751b.png)
+![T5e](https://user-images.githubusercontent.com/103142567/174484256-57a5c4b8-f090-4879-bdff-32a8328b64c1.png)
+![T7e](https://user-images.githubusercontent.com/103142567/174484261-ddf4d3d4-8469-410e-bd41-7622843747f3.png)
+![T8e](https://user-images.githubusercontent.com/103142567/174484265-1e5ae563-08a3-43ae-aedf-ec067e8c3418.png)
+![T10e](https://user-images.githubusercontent.com/103142567/174484274-986d2d33-b028-4698-846e-64a4d485f1cf.png)
+![T11e](https://user-images.githubusercontent.com/103142567/174484278-681e2388-b208-47cd-95e5-ddef45fba10d.png)
+![T12e](https://user-images.githubusercontent.com/103142567/174484282-08ce59ad-369f-4e9c-bd90-0d86b7d7bec5.png)
+![T14e](https://user-images.githubusercontent.com/103142567/174484284-6bc7b0e3-c5bc-4183-914a-1345ac1e8445.png)
+![T17e](https://user-images.githubusercontent.com/103142567/174484288-158c0cfd-07d7-4eff-b8b9-c507162a7253.png)
+![T18e](https://user-images.githubusercontent.com/103142567/174484294-ccbfc26f-2539-431f-82b3-125cd8c3a7c8.png)
