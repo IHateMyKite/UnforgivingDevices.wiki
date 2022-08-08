@@ -55,7 +55,16 @@ Every modifier can have the different number of parameters, and some have none. 
 **Parameters**:  
 1 - Minimum gold rewarded, Int  
 2 - (optional) Maximum gold rewarded, Int, not filling this parameter will result in actor gaining fixed amount of gold  
+3 - (optional) Mode, Int, not filling this parameter will use mode 0  
+* 0 - Value is not affected  
+* 1 - Value is % increased based on actor LEVEL per *parameter*  
+* 2 - Value is ABS increased based on actor LEVEL per *parameter*   
+
+4 - (optional) Mode *parameter*, Float, Parameter in case that Mode > 0  
+
 **Example**: `LootGold;100,500` -> Actor will get random amount of gold in range 100-500  
+**Example**: `LootGold;100,500,1,0.1` -> In case that actor have Level=10, then resulting gold will be in range 100*(1 + 10x0.1) - 500*(1 + 10x0.1) = 200 - 1000 Gold  
+**Example**: `LootGold;100,500,2,10.0` -> In case that actor have Level=5, then resulting gold will be in range 100+(10x5) - 500+(10x5) = 150 - 550 Gold
 ***  
 ### MAH  
 **Meaning**: Hour manifest  
