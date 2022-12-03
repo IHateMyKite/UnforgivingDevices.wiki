@@ -17,7 +17,7 @@ You will need sources from these mods to make UD compilable and working
 * Sexlab and SLA should already have sources in right folder.
 * Other DD dependencies - DD have some more soft requirements, but you don't really need these sources. Will explain later in section about notepad.
 
-**ModSources** folder.
+
 
 # Tools
 In this sections, I will explain which developer tools are IMHO best for developing this most. If you have more experience with other tools, you can use them instead. As long as the results are the same there is not the issue.
@@ -25,7 +25,8 @@ In this sections, I will explain which developer tools are IMHO best for develop
 ## Mod Organizer 2
 Will not talk much about it. You should be able to find plenty of tutorials about it on internet. I will just mention some important parts in later parts of this tutorial.
 
-Create new empty mod and enable it. You can name it **ModSources** or something, it doesn't matter.l You will then have to place all the sources from required mods here.
+Create new empty mod and enable it. You can name it **ModSources** or something, it doesn't matter. You will then have to place all the sources from required mods here.
+
 ![MO2](https://user-images.githubusercontent.com/103142567/205453235-3bcb5f93-a7f7-48e5-88c5-19a0c4925005.png)
 
 ## Notepad++
@@ -37,11 +38,10 @@ After it is downloaded, you will have to download Papyrus plugin, and install. [
 
 ![Notepad++plugin](https://user-images.githubusercontent.com/103142567/205451543-5d611edc-602c-4bca-a43f-1dba3c3af152.png)
 
-![Plugin1](https://user-images.githubusercontent.com/103142567/205451926-0cba9a02-475c-4295-b9e6-f4ce266dfa40.png)
 
 In case of LE, you only want to output the scripts in to the Scripts folder, which is above the source folder. In case you are using SE, you also need to change default game to SkyrimSE. The plugin will actually also look for scripts in SE source script folder. So you should not need to change the directories.
 
-
+![Plugin1](https://user-images.githubusercontent.com/103142567/205451926-0cba9a02-475c-4295-b9e6-f4ce266dfa40.png)
 ![Plugin2](https://user-images.githubusercontent.com/103142567/205452332-6921ccb3-d429-422b-b191-bdadd12438f3.png). 
 
 Alternatively, in case of MO2, it might be better idea to just past in there the absolute path to some new empty mod folder. Why? Because the papyrus plugin allows you to jump in to the scripts which are mounted on VMI. So the scripts are actually directly in Data folder. Because of that, if you try to compile them, it will output the compiled version directly in to the data folder. This is not what you want to do, as the script will most likely get overwritten by the base mod (unless you are making new script). So either do not compile VMI scripts, or change the path from .. to some different one. So lets use the power of MO2 of our advatange. Lets create new empty mod and name it **CompiledSources**. Next we click on Open in explorer. 
@@ -56,10 +56,12 @@ Then just past it in to the plugin settings
 
 ![MO2](https://user-images.githubusercontent.com/103142567/205454936-22b83ace-cd86-4575-b35d-968e8abbfb43.png)
 
-Now for the last step, you will have to add Notepad++ to MO2 as app. You do by opening drop down menu for executables and selecting <edit ...>
+Now for the last step, you will have to add Notepad++ to MO2 as app. You do it by opening drop down menu for executables and selecting <edit ...>
+
 ![MO2](https://user-images.githubusercontent.com/103142567/205455117-47dd6813-9485-44f2-ac3c-83fab894de2b.png)
 
 Select Add from file
+
 ![MO2](https://user-images.githubusercontent.com/103142567/205455152-49a5ca63-b2a1-4809-84f3-c7f9c36cc45a.png)
 
 Found the folder in which the Notepad++ was installed and select the executable notepad++.exe
@@ -72,7 +74,7 @@ After that, the MO2 executable should look like this
 
 If you want to do some more specific mod orientated scripting, you can edit the notepad start arguments by adding following line to Arguments field
 
-`-multiInst -nosession -openFoldersAsWorkspace "C:\Users\\AppData\Local\ModOrganizer\Skyrim\mods\UnforgivingDevices\Scripts\Source"`
+`-multiInst -nosession -openFoldersAsWorkspace "EDIT THIS TO ABSOLUTE PATH TO THE UD MODS FOLDER"`
 
 Now you if you run the executable with the mentioned arguments, you will see something like this
 
@@ -90,9 +92,9 @@ As you see, the path is actually not pointing to the MO2 folder with installed D
 
 ![Error1](https://user-images.githubusercontent.com/103142567/205452557-b3a0c54b-0c74-4129-a920-99a74b270d94.png)
 
-Oh no, the errors! The errors are caused by missing the sources. To make the papyrus compile correctly it needs to have access to all scripts which are mentioned in the compiling scrip. So if UnforgivingDevicesMain.psc have linked zadlibs.pas and that have linked fnis.psd, it means you will have to get the source. Or do you ? I will now explain to you very simple trick on how to bypass this check without needing to install any other mods. 
+Oh no, the errors! The errors are caused by missing the sources. To make the papyrus compile correctly it needs to have access to all scripts which are mentioned in the compiling scrip. So if UnforgivingDevicesMain.psc have linked zadlibs.psc and that have linked fnis.psc, it means you will have to get the source. Or do you ? I will now explain to you very simple trick on how to bypass this check without needing to install any other mods. 
 
-For example, when trying to compile UnforgivingDevicesMain.psc, it will show many errors about missing scripts. Let's try to fix one of them. If you do not want to use mods, but do not want to use the following technique, you can download the mod and just copy the sources to your 
+For example, when trying to compile UnforgivingDevicesMain.psc, it will show many errors about missing scripts. Let's try to fix one of them. If you do not want to use mods, but do not want to use the following technique, you can download the mod and just copy the sources to some empty MO2 folder and eneble it.
 
 Double-click the error. This will open the file and exact location of error.
 
@@ -113,7 +115,9 @@ After all errors are removed, the script should finally compile without issue.
 ![notepad](https://user-images.githubusercontent.com/103142567/205456063-4dbc78f4-3691-4103-ba70-c541d3817bf6.png)
 
 If you configurated the notepad with absolute path, the Script folder should now have compiled UnforgivingDevices.pex
-![obrazek](https://user-images.githubusercontent.com/103142567/205456101-5526cbbd-37c7-4f3d-8c89-aa95ae2420ec.png)
+
+![Finish](https://user-images.githubusercontent.com/103142567/205456101-5526cbbd-37c7-4f3d-8c89-aa95ae2420ec.png)
+
 If you are using relative path (..), it will be placed directly in UD mod folder in Scripts
 
 In case there are more errors which do not relate to the missing scripts, please let me know and I will try to help
