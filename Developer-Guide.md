@@ -1,4 +1,4 @@
-#Foreword
+# Foreword
 This wiki page should work as simple tutorial for people who want to help with the mod development, but they don't know how.Before you continue there is one mayor thing you need to realize. Unforgiving Devices is mostly Papyrus scripts (lets say around 90%), everything else is esp and other things. This means that you should have at least the basic knowledge about programming and scripting. And with basic, I mean the most basic things you can imagine. Here is simple test, if you can answer all questions you more then ready
 
 * What is function
@@ -9,7 +9,7 @@ If you can answer all of them, then you have nothing to worry about. Papyrus is 
 
 As I said, other 10% is mostly .esp. Esp are just Bethesda way of doing modding easier. There are many tutorials about them and even more examples. Might be little trickier to understand then Papyrus, but once you understand how it fundamentally work, you will have no more issues ever (It's basically uglier XML with some compression). 
 
-#Required mods
+# Required mods
 You will need sources from these mods to make UD compilable and working
 * Base game scripts (you need this allways when you wan't to compile any papyrus scripts). To get them, you will have to download creation kit. The sources should be then placed in skyrim data folder as Scripts.rar. Extract the rar in to the data folder.
 * DD - You  can get sources by selecting Source option in fomod when installing the mod.
@@ -19,10 +19,10 @@ You will need sources from these mods to make UD compilable and working
 
 **ModSources** folder.
 
-#Tools
+# Tools
 In this sections, I will explain which developer tools are IMHO best for developing this most. If you have more experience with other tools, you can use them instead. As long as the results are the same there is not the issue.
 
-##Mod Organizer 2
+## Mod Organizer 2
 Will not talk much about it. You should be able to find plenty of tutorials about it on internet. I will just mention some important parts in later parts of this tutorial.
 
 Create new empty mod and enable it. You can name it **ModSources** or something, it doesn't matter.l You will then have to place all the sources from required mods here.
@@ -39,8 +39,12 @@ After it is downloaded, you will have to download Papyrus plugin, and install. [
 
 ![Plugin1](https://user-images.githubusercontent.com/103142567/205451926-0cba9a02-475c-4295-b9e6-f4ce266dfa40.png)
 
-In case of LE, you wan't to output the scripts in to the Scripts folder, which is above the source folder. In case you are using SE, just change default game to SkyrimSE. The plugin will actually also look for scripts in SE source script folder. So you should not need to change the directories.
-![Plugin2](https://user-images.githubusercontent.com/103142567/205452332-6921ccb3-d429-422b-b191-bdadd12438f3.png). Also, in case of MO2, it might be better idea to just past in there absolute path to some new mod. Why? Because the papyrus plugin allows you to jump in to the scripts which are mounted on VMI. So the scripts are actually directly in Data folder. Because of that, if you try to compile them, it will output the compiled version directly in to the data folder. This is not what you want to do, as the script will most likely get overwritten by the base mod (unless you are making new script). So either do not compile VMI scripts, or change the path from .. to some different one. So lets use the power of MO2 of our advatange. Lets create new empty mod and name it **CompiledSources**. Next we click on Open in explorer. 
+In case of LE, you only want to output the scripts in to the Scripts folder, which is above the source folder. In case you are using SE, you also need to change default game to SkyrimSE. The plugin will actually also look for scripts in SE source script folder. So you should not need to change the directories.
+
+
+![Plugin2](https://user-images.githubusercontent.com/103142567/205452332-6921ccb3-d429-422b-b191-bdadd12438f3.png). 
+
+Alternatively, in case of MO2, it might be better idea to just past in there the absolute path to some new empty mod folder. Why? Because the papyrus plugin allows you to jump in to the scripts which are mounted on VMI. So the scripts are actually directly in Data folder. Because of that, if you try to compile them, it will output the compiled version directly in to the data folder. This is not what you want to do, as the script will most likely get overwritten by the base mod (unless you are making new script). So either do not compile VMI scripts, or change the path from .. to some different one. So lets use the power of MO2 of our advatange. Lets create new empty mod and name it **CompiledSources**. Next we click on Open in explorer. 
 
 ![MO2](https://user-images.githubusercontent.com/103142567/205453542-60092715-a232-4d9d-bdb3-5e848679cae2.png)
 
