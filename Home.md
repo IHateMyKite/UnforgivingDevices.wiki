@@ -8,4 +8,8 @@ This are all examples of what I want to archieve in this mod (not what is curren
 # Requirements 
 Devious Devices (And all mods they require)  5.1 or 5.2b4  
 UIExtensions  
-ConsoleUtil  
+ConsoleUtil
+
+#Soft requirements
+ZaZAnimationsPack
+SlaveTats
