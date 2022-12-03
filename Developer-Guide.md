@@ -120,4 +120,4 @@ If you configurated the notepad with absolute path, the Script folder should now
 
 If you are using relative path (..), it will be placed directly in UD mod folder in Scripts
 
-In case there are more errors which do not relate to the missing scripts, please let me know and I will try to help
+In case there are more errors which do not relate to the missing scripts, please let me know [here](https://github.com/IHateMyKite/UnforgivingDevices/discussions/104) and I will try to help
