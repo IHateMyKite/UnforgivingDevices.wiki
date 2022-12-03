@@ -6,7 +6,7 @@ My goal with this mod is to make custom devices with custom behavier. My vision 
 This are all examples of what I want to archieve in this mod (not what is currently in this mod yet).
 
 # Requirements 
-* Devious Devices (And all mods they require)  5.1 or 5.2b4  
+* Devious Devices (And all mods they require)  5.1 or newer  
 * UIExtensions  
 * ConsoleUtil
 * SkyUi
