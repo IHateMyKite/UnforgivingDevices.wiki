@@ -10,6 +10,6 @@ Devious Devices (And all mods they require)  5.1 or 5.2b4
 UIExtensions  
 ConsoleUtil
 
-#Soft requirements
-ZaZAnimationsPack
-SlaveTats
+# Soft requirements
+* ZaZAnimationsPack
+* SlaveTats
