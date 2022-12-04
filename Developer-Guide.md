@@ -112,7 +112,7 @@ After compiling UnforgivingDevicesMain.psc again, you can see that commenting al
 
 After all errors are removed, the script should finally compile without issue.
 
-![notepad](https://user-images.githubusercontent.com/103142567/205456063-4dbc78f4-3691-4103-ba70-c541d3817bf6.png)
+![notepad](https://user-images.githubusercontent.com/103142567/205490725-d702af85-49fd-4871-bc43-3b19d6a1f9a3.png)
 
 If you configurated the notepad with absolute path, the Script folder should now have compiled UnforgivingDevices.pex
 
