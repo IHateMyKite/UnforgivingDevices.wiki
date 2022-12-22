@@ -17,8 +17,6 @@ You will need sources from these mods to make UD compilable and working
 * Sexlab and SLA should already have sources in right folder.
 * Other DD dependencies - DD have some more soft requirements, but you don't really need these sources. Will explain later in section about notepad.
 
-
-
 # Tools
 In this sections, I will explain which developer tools are IMHO best for developing this most. If you have more experience with other tools, you can use them instead. As long as the results are the same there is not the issue.
 
@@ -124,4 +122,21 @@ In case there are more errors which do not relate to the missing scripts, please
 
 ## xEdit
 
-TODO
+xEdit is a tool which is a great replacement for Creation Kit in some capacity. In comparison to CK, xEdit have the following pluses
+
+* It loads much faster
+* Some operations are much easier to do
+* Finding specific forms is mostly easier as all forms are grouped by mod
+* Have many advanced features which CK doesn't have (rename of EditorID, copying multiple forms to different mod, creating patches, Pascal scripts)
+* Allow to do some things that CK can't, like using single script for all dialogue script fragments
+* No CTD
+
+There are obviously also few downsides, mainly
+
+* CK can copy and paste conditions, while xEdit can't (but I would low this feature in xEdit)
+* CK have 3D rendering window which shows you the word, objects, etc... xEdit have nothing like this. You can still edit object position in xEdit, but it's much harder when you don't see what you are doing
+
+In the end, xEdit is just better when it comes to developing UD, because there is no need for 3D render windows. Condition copying would be cool, but is not super important.
+
+There are many tutorials about xEdit on internet, so I will not be talking about it much. The only think I will say is that when creating a push request which is intended to updated main .esp, all changes should be placed in separate .esp with suffix PRxxx_ where xxx is pull request number. Once the PR is merged, I will also merge the esp.
+
