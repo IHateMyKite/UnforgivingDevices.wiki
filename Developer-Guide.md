@@ -28,7 +28,7 @@ Create new empty mod and enable it. You can name it **ModSources** or something,
 ![MO2](https://user-images.githubusercontent.com/103142567/205453235-3bcb5f93-a7f7-48e5-88c5-19a0c4925005.png)
 
 ## Notepad++
-I'm using Notepad++ for more than a yes, and I was never happier that I trowed Creation Kit out of window. It's faster, it's nicer, and it's even easier to install and make it work. There is no single reason to use Creation Kit for compiling papyrus scripts instead of Notepad++. 
+I'm using Notepad++ for more than a year, and I was never happier that I throwed Creation Kit out of window. It's faster, it's nicer, and it's even easier to install and make it work. There is no single reason to use Creation Kit for compiling papyrus scripts instead of Notepad++. 
 
 You will have to start by first download and install Notapad++. [Link](https://notepad-plus-plus.org/downloads/). 
 
