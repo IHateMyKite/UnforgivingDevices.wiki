@@ -83,4 +83,14 @@ This is device which is actually visibly equipped on actor. In comparison to ID,
 | Harness or corset. These devices are incompatible with each other        |             | zad_DeviousHarness, zad_DeviousCorset | 58   |
 |                                                                          |             |                                       | 60   |
 
+# Tips
+Creating new devices from the blank state is very hard, and should not be done. Instead, existing similar device should be copied and edited. For example, if we want to create new armbinder device, we can use existing armbinder from Integration or Expansion. You can easily copy the device with xEdit
+
+![CopyTip](https://user-images.githubusercontent.com/103142567/214352285-2cc7fb49-034a-4e48-adba-474cacc4f1db.png)
+
+Don't forget to copy both the ID and RD of the same device! Select where you wan't to copy the device and change editorID. Next, you just do following things
+1. Rename the device (more in previous ID section) and change the description
+2. Update deviceInventory and deviceRendered on equip script on the new inventory armor. It should point to the copied armors
+3. Now, the device should work correctly in-game. You can now just update some properties, 3D model, etc.. to make the device unique
+
 # Basic device properties
