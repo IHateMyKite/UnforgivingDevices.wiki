@@ -18,6 +18,6 @@ This are all examples of what I want to archieve in this mod (not what is curren
 | PO3 Papyrus Extender         | No                    | X                                                                                                         | https://www.nexusmods.com/skyrimspecialedition/mods/22854                                                                                                       |
 
 
-# Soft requirements
+# Optional mods
 * ZaZAnimationsPack
 * SlaveTats
