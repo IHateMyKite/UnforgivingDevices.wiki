@@ -1,11 +1,11 @@
 # Foreword
 This page will provide some basic information about custom devices, and how you can create new ones 
 
-# Design
+# Devious Devices Design
 UD works very similarly as DD. But there are still some exception, so let me first explain how Devious Devices work.
 Every device in devious devices made from 2 separate armors. Inventory armor (device) and render armor (device).
 ## Inventory device
-This is the armor which you can interact in game through inventory. It also contains equip script (base script is zadequipscript), which does all lock/unlock related operations. **It is important to note that the Inventory device doesn't have 3D model (which you can see on your character)!!** It only have model
+This is the armor which you can interact in game through inventory. It also contains equip script (base script is zadequipscript), which does all lock/unlock related operations. **It is important to note that the Inventory device doesn't have 3D model (which you can see on your character)!!** It only have inventory model
 
 ![ID](https://user-images.githubusercontent.com/103142567/214339533-9a091c7e-b69b-49b6-acd0-e8a6adc4dd6e.png)
 
@@ -14,7 +14,7 @@ As you can see from above example, every ID (shortcut for Inventory device) shou
 * Description. Is optional, as not having it will not break device.
 * Inventory keyword zad_InventoryDevice, and other 2 keywords MagicDisallowEnchanting and VendorNoSale. **These keywords always needs to be present, otherwise the device will not work properly!!**.
 * World model (model which is shown when item is viewed in inventory or container). Is optional, as not having it will not break device.
-* Equip script zadequipscript or script which extends zadequipscript. Without, the device will not do anything when equipped. I recommend that you ready the scripts properties yourself, as it's the quickest way of learning what which property does (and I also can save myself from writting it here). I will onyl tell you, that you ALLWAYS needs to change at least the 3 following properties (you should always copy existing device and edit, more on this later): 
+* Equip script zadequipscript or script which extends zadequipscript. Without, the device will not do anything when equipped. I recommend that you read about the scripts properties yourself directly from the script, as it's the quickest way of learning what which property does (and I also can save myself from writting it here). I will only tell you, that you ALLWAYS needs to change at least the 3 following properties (you should always copy existing device and edit, more on this later): 
   * **deviceInventory** which should point to the same armor which contains the script. 
 
 ![IDProperty](https://user-images.githubusercontent.com/103142567/214341494-aff56426-ba0c-47b1-a1b1-ae7ab0b4c8ee.png)
@@ -83,7 +83,7 @@ This is device which is actually visibly equipped on actor. In comparison to ID,
 | Harness or corset. These devices are incompatible with each other        |             | zad_DeviousHarness, zad_DeviousCorset | 58   |
 |                                                                          |             |                                       | 60   |
 
-# Tips
+## Tips
 Creating new devices from the blank state is very hard, and should not be done. Instead, existing similar device should be copied and edited. For example, if we want to create new armbinder device, we can use existing armbinder from Integration or Expansion. You can easily copy the device with xEdit
 
 ![CopyTip](https://user-images.githubusercontent.com/103142567/214352285-2cc7fb49-034a-4e48-adba-474cacc4f1db.png)
@@ -93,4 +93,24 @@ Don't forget to copy both the ID and RD of the same device! Select where you wan
 2. Update deviceInventory and deviceRendered on equip script on the new inventory armor. It should point to the copied armors
 3. Now, the device should work correctly in-game. You can now just update some properties, 3D model, etc.. to make the device unique
 
-# Basic device properties
+# Unforgiving Devices Design
+Unforgiving Devices are a little harder to create, as there are many more properties. Every UD (Unforgiving Devices) is also created from Inventory armor and render armor. But main differences are as follows
+* RD also have script. This script is named UD_CustomDevice_RenderScript, and it is the main brain of all UD, as it this script which stores all variables about device, contains update functions, and is also responsible for minigame
+* 
+
+## Inventory device
+![UDID](https://user-images.githubusercontent.com/103142567/216071336-3318b917-0a70-45bd-be0f-6c8102ac4276.png)
+
+All rules from [DD section](https://github.com/IHateMyKite/UnforgivingDevices/wiki/Device-creation-tutorial#inventory-device) should be first fulfilled. Then following things needs have to be done
+
+* Keyword UD_InventoryDevice have to be added
+* Existing DD script should be replaced with UD_CustomDevice_EquipScript. This can be done without removing the scipt by simply renaming the script (can't be done in CK, only in xEdit)
+
+## Inventory device
+
+![UDRD](https://user-images.githubusercontent.com/103142567/216073356-9acc194b-2f4b-4e64-9934-f279aef74862.png)
+
+All rules from [DD section](https://github.com/IHateMyKite/UnforgivingDevices/wiki/Device-creation-tutorial#render-device) should be first fulfilled. Then following things needs have to be done
+
+* Keyword UD_UnforgivingDevice have to be added
+* Related device script have to be added and its properties filled correctly. More about script types and properites in other sections of wiki
