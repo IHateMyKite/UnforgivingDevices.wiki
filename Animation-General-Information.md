@@ -89,8 +89,8 @@ paired.<zad_DD>[].aggr | Integer | Rate of aggressiveness (from the second actor
 <h2><a id="user-content-using-vba-to-generate-json" class="anchor" aria-hidden="true" href="https://github.com/iiw2012/UDAnimationsSE/wiki#using-vba-to-generate-json"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h2><h2>Using VBA to generate JSON</h2>
 <p>Due to the cumbersome file syntax, it is difficult to format them 
 manually. To facilitate this task, an Excel file has been created with 
-VBA functions that export a table content to JSON (see <a href="https://github.com/iiw2012/UDAnimationsSE/blob/main/docs/UD_Anim_Custom.xls">https://github.com/iiw2012/UDAnimationsSE/blob/main/docs/UD_Anim_Custom.xls</a>).</p>
-<p>Brief examples how to use it see there: <a href="https://github.com/iiw2012/UDAnimationsSE/wiki/Using-VBA-to-generate-JSON-file-with-animations-defs">https://github.com/iiw2012/UDAnimationsSE/wiki/Using-VBA-to-generate-JSON-file-with-animations-defs</a></p><!--EndFragment-->
+VBA functions that export a table content to JSON (see <a href="https://github.com/iiw2012/UDAnimationsSE/blob/main/docs/UD_Anim_Custom.xls">https://github.com/iiw2012/UDAnimationsSE/blob/main/docs/UD_Anim_Custom.xls</a> or <a href="https://github.com/iiw2012/UDAnimationsSE/blob/main/docs/UD_Anim_Custom.xls">https://github.com/IHateMyKite/UnforgivingDevices/blob/main/docs/UD%20Paired%20Struggle.xls</a>).</p>
+<p>Brief examples how to use it see there: <a href="https://github.com/iiw2012/UDAnimationsSE/wiki/Using-VBA-to-generate-JSON-file-with-animations-defs">https://github.com/IHateMyKite/UnforgivingDevices/wiki/Using-Excel-VBA-to-generate-animation-files</a></p><!--EndFragment-->
 
 </body>
 </html>
