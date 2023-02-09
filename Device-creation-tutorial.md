@@ -71,11 +71,11 @@ All rules from [DD section](https://github.com/IHateMyKite/UnforgivingDevices/wi
 * Keyword UD_InventoryDevice have to be added
 * Existing DD script should be replaced with UD_CustomDevice_EquipScript. This can be done without removing the scipt by simply renaming the script (can't be done in CK, only in xEdit)
 
-## Inventory device
+## Render device
 
 ![UDRD](https://user-images.githubusercontent.com/103142567/216073356-9acc194b-2f4b-4e64-9934-f279aef74862.png)
 
 All rules from [DD section](https://github.com/IHateMyKite/UnforgivingDevices/wiki/Device-creation-tutorial#render-device) should be first fulfilled. Then following things needs have to be done
 
 * Keyword UD_UnforgivingDevice have to be added
-* Related device script have to be added and its properties filled correctly. More about script types and properites in other sections of wiki
+* Related device script have to be added and its properties filled correctly. More about script types [here](https://github.com/IHateMyKite/UnforgivingDevices/wiki/Device-types---scripts) and properites [here](https://github.com/IHateMyKite/UnforgivingDevices/wiki/Device-Properties)
