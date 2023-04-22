@@ -32,4 +32,5 @@
 | Chastity bra                                                             |             | zad_DeviousBra                        | 56   |
 | Vaginal plug                                                             |             | zad_DeviousPlugVaginal                | 57   |
 | Harness or corset. These devices are incompatible with each other        |             | zad_DeviousHarness, zad_DeviousCorset | 58   |
+| Arm cuffs                                                                |             | zad_DeviousArmCuffs                   | 59   |
 |                                                                          |             |                                       | 60   |
